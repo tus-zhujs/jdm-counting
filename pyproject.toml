@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ugcount"
+version = "0.1.0"
+description = "Exact counting and class-uniform sampling of connected unlabeled graphs"
+requires-python = ">=3.12"
+dependencies = ["networkx==3.7"]
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

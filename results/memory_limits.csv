@@ -1,0 +1,12 @@
+family,n,degree,max_degree,k,status,implementation,evaluation,cycle_type_filter,batch_size,wall_s,peak_rss_mib,peak_cgroup_mib,stop_reason
+jdm_independent_degree_two,72,3,,18,memory_limited,compact,forward,strong,all,1584.8887452296913,16399.28515625,16427.26171875,worker_threshold
+jdm_independent_degree_two,40,4,,10,memory_limited,compact,forward,strong,all,1331.3279903121293,16363.80078125,16384.12109375,worker_threshold
+bounded_degree,70,,3,,memory_limited,compact,forward,refined,all,3255.740435536951,16535.48046875,16561.8671875,worker_threshold
+bounded_degree,45,,4,,memory_limited,compact,forward,refined,all,4913.865850079805,16383.30859375,16410.8828125,worker_threshold
+bounded_degree,36,,5,,memory_limited,compact,forward,refined,all,8722.25041256845,16363.625,16391.51953125,worker_threshold
+bounded_degree,31,,6,,memory_limited,compact,forward,refined,all,13750.062627334148,16408.97265625,16436.66796875,worker_threshold
+regular,84,3,,,memory_limited,compact,forward,strong,all,1642.7583976835012,16453.33203125,16478.6796875,worker_threshold
+regular,51,4,,,memory_limited,compact,forward,strong,all,1524.1814885400236,16478.46484375,16499.66796875,memory_pressure
+regular,42,5,,,memory_limited,compact,forward,strong,all,1503.716257110238,16559.203125,16585.24609375,worker_threshold
+regular,36,6,,,memory_limited,compact,forward,strong,all,2017.4079494327307,16431.359375,16460.32421875,worker_threshold
+regular,32,7,,,memory_limited,compact,forward,strong,all,2819.226599216461,16372.265625,16398.56640625,worker_threshold

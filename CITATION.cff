@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the enumeration tables, please cite the accompanying paper."
+title: "jdm-counting"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Zhu
+    given-names: Jianshen
+license: MIT
+repository-code: "https://github.com/tus-zhujs/jdm-counting"
+preferred-citation:
+  type: unpublished
+  title: "Quasipolynomial-Time Counting of Connected Unlabeled Graphs: Joint-Degree Matrices and Beyond"
+  authors:
+    - family-names: Zhu
+      given-names: Jianshen
+  year: 2026
