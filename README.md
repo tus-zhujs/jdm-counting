@@ -1,6 +1,6 @@
 # jdm-counting
 
-Implementation and enumeration data accompanying Jianshen Zhu, **Quasipolynomial-Time Counting of Connected Unlabeled Graphs: Joint-Degree Matrices and Beyond** (2026).
+Implementation and enumeration data accompanying Jianshen Zhu, **Quasipolynomial-Time Counting of Connected Unlabeled Graphs: Joint-Degree Matrices and Beyond** (2026; [arXiv:2612.23890](https://arxiv.org/abs/2612.23890)).
 
 This repository provides algorithms for exact counting of connected unlabeled graphs with prescribed joint-degree matrices (JDMs). It also includes implementations for regular graphs, graphs of bounded maximum degree, and graphs with vertex types or more general local incidence constraints, including proper edge colorings. Exact uniform sampling of connected unlabeled graphs with a prescribed JDM is also supported.
 
@@ -128,4 +128,4 @@ The data check verifies stored exact integer identities, complete enumeration do
 
 ## Citation and license
 
-Please cite the accompanying paper (see [`CITATION.cff`](CITATION.cff)) when using the algorithms or enumeration data. The implementation is released under the [MIT License](LICENSE). Reference counts from external sources are identified in the measurement files and remain attributable to their respective sources.
+Please cite [arXiv:2612.23890](https://arxiv.org/abs/2612.23890) when using the algorithms or enumeration data. Citation metadata is available in [`CITATION.cff`](CITATION.cff). The implementation is released under the [MIT License](LICENSE). Reference counts from external sources are identified in the measurement files and remain attributable to their respective sources.
